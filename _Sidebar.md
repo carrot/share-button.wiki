@@ -10,7 +10,7 @@
 * [Latest Release](https://github.com/carrot/share-button/releases/latest)
 * [Changelog](https://github.com/carrot/share-button/releases)
 
-**Contributors** 
+**Maintainers** 
 
 * [Tom Milewski](http://twitter.com/tmilewski)
 * [Jeff Escalante](http://twitter.com/jescalan)
