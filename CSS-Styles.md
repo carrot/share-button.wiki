@@ -3,287 +3,296 @@
 Generated CSS:
 
 ```css
+// Base height and width of the button
 .share-button.sharer-0 {
-  -khtml-user-select:none;
-  -moz-user-select:none;
-  -ms-user-select:none;
-  -webkit-touch-callout:none;
-  -webkit-user-select:none;
-  height:20px;
-  user-select:none;
-  width:92px;
+  -khtml-user-select:    none;
+  -moz-user-select:      none;
+  -ms-user-select:       none;
+  -webkit-touch-callout: none;
+  -webkit-user-select:   none;
+  user-select:           none;
+  height: 20px;
+  width: 92px;
 }
 
+// Icon font for leading share icon
 .share-button.sharer-0 [class*=entypo-]:before {
-  font-family:entypo,sans-serif;
+  font-family: entypo,sans-serif;
 }
 
+// Main button, icon, and text styles
 .share-button.sharer-0 label {
-  -webkit-transition:all .3s ease;
-  background:#a29baa;
-  border-radius:5px;
-  color:#333;
-  cursor:pointer;
-  font-size:16px;
-  margin:0;
-  padding:5px 10px;
-  transition:all .3s ease;
+  -webkit-transition: all .3s ease;
+  transition:         all .3s ease;
+  background: #a29baa;
+  border-radius: 5px;
+  color: #333;
+  cursor: pointer;
+  font-size: 16px;
+  margin: 0;
+  padding: 5px 10px;
 }
 
+// Main button, icon, and text styles upon hover
 .share-button.sharer-0 label:hover {
-  opacity:.8;
+  opacity: .8;
 }
 
+// Main text styles ("Share")
 .share-button.sharer-0 label span {
-  -webkit-font-smoothing:antialiased;
-  font-family:Lato,sans-serif;
-  font-size:.9em;
-  font-weight:700;
-  padding-left:6px;
-  text-transform:uppercase;
+  -webkit-font-smoothing: antialiased;
+  font-family: Lato,sans-serif;
+  font-size: .9em;
+  font-weight: 700;
+  padding-left: 6px;
+  text-transform: uppercase;
 }
 
+// div containing all social icons
 .share-button.sharer-0 .social {
-  -webkit-transition:all .4s ease;
-  margin-left:-15px;
-  opacity:0;
-  transition:all .4s ease;
+  -webkit-transition: all .4s ease;
+  transition:         all .4s ease;
+  margin-left: -15px;
+  opacity: 0;
 }
 
 .share-button.sharer-0 .social.top {
-  -ms-transform-origin:0 0;
-  -webkit-transform-origin:0 0;
-  margin-top:-80px;
-  transform-origin:0 0;
+  -ms-transform-origin:     0 0;
+  -webkit-transform-origin: 0 0;
+  transform-origin:         0 0;
+  margin-top: -80px;
 }
 
 .share-button.sharer-0 .social.bottom {
-  -ms-transform-origin:0 0;
-  -webkit-transform-origin:0 0;
-  margin-top:5px;
-  transform-origin:0 0;
+  -ms-transform-origin:     0 0;
+  -webkit-transform-origin: 0 0;
+  transform-origin:         0 0;
+  margin-top: 5px;
 }
 
 .share-button.sharer-0 .social.middle {
-  margin-top:-34px;
+  margin-top: -34px;
 }
 
 .share-button.sharer-0 .social.middle.right {
-  -ms-transform-origin:5% 50%;
-  -webkit-transform-origin:5% 50%;
-  margin-left:105px;
-  transform-origin:5% 50%;
+  -ms-transform-origin:     5% 50%;
+  -webkit-transform-origin: 5% 50%;
+  transform-origin:         5% 50%;
+  margin-left: 105px;
 }
 
 .share-button.sharer-0 .social.middle.left {
-  -ms-transform-origin:5% 50%;
-  -webkit-transform-origin:5% 50%;
-  transform-origin:5% 50%;
+  -ms-transform-origin:     5% 50%;
+  -webkit-transform-origin: 5% 50%;
+  transform-origin:         5% 50%;
 }
 
 .share-button.sharer-0 .social.right {
-  margin-left:14px;
+  margin-left: 14px;
 }
 
+// Hides initial animation upon page load
 .share-button.sharer-0 .social.load {
-  -webkit-transition:none!important;
-  transition:none!important;
+  -webkit-transition: none!important;
+  transition: none!important;
 }
 
+// Positioning based on the number of enabled networks
 .share-button.sharer-0 .social.networks-1 {
-  width:60px;
+  width: 60px;
 }
 
 .share-button.sharer-0 .social.networks-1.center,.share-button.sharer-0 .social.networks-1.left {
-  margin-left:14px;
+  margin-left: 14px;
 }
 
 .share-button.sharer-0 .social.networks-1.middle.left {
-  margin-left:-70px;
+  margin-left: -70px;
 }
 
 .share-button.sharer-0 .social.networks-1 ul {
-  width:60px;
+  width: 60px;
 }
 
 .share-button.sharer-0 .social.networks-2 {
-  width:120px;
+  width: 120px;
 }
 
 .share-button.sharer-0 .social.networks-2.center {
-  margin-left:-13px;
+  margin-left: -13px;
 }
 
 .share-button.sharer-0 .social.networks-2.left {
-  margin-left:-44px;
+  margin-left: -44px;
 }
 
 .share-button.sharer-0 .social.networks-2.middle.left {
-  margin-left:-130px;
+  margin-left: -130px;
 }
 
 .share-button.sharer-0 .social.networks-2 ul {
-  width:120px;
+  width: 120px;
 }
 
 .share-button.sharer-0 .social.networks-3 {
-  width:180px;
+  width: 180px;
 }
 
 .share-button.sharer-0 .social.networks-3.center {
-  margin-left:-45px;
+  margin-left: -45px;
 }
 
 .share-button.sharer-0 .social.networks-3.left {
-  margin-left:-102px;
+  margin-left: -102px;
 }
 
 .share-button.sharer-0 .social.networks-3.middle.left {
-  margin-left:-190px;
+  margin-left: -190px;
 }
 
 .share-button.sharer-0 .social.networks-3 ul {
-  width:180px;
+  width: 180px;
 }
 
 .share-button.sharer-0 .social.networks-4 {
-  width:240px;
+  width: 240px;
 }
 
 .share-button.sharer-0 .social.networks-4.center {
-  margin-left:-75px;
+  margin-left: -75px;
 }
 
 .share-button.sharer-0 .social.networks-4.left {
-  margin-left:162px;
+  margin-left: 162px;
 }
 
 .share-button.sharer-0 .social.networks-4.middle.left {
-  margin-left:-250px;
+  margin-left: -250px;
 }
 
 .share-button.sharer-0 .social.networks-4 ul {
-  width:240px;
+  width: 240px;
 }
 
 .share-button.sharer-0 .social.networks-5 {
-  width:300px;
+  width: 300px;
 }
 
 .share-button.sharer-0 .social.networks-5.center {
-  margin-left:-105px;
+  margin-left: -105px;
 }
 
 .share-button.sharer-0 .social.networks-5.left {
-  margin-left:-225px;
+  margin-left: -225px;
 }
 
 .share-button.sharer-0 .social.networks-5.middle.left {
-  margin-left:-320px;
+  margin-left: -320px;
 }
 
 .share-button.sharer-0 .social.networks-5 ul {
-  width:300px;
+  width: 300px;
 }
 
+// Transition for when the button has been activated
 .share-button.sharer-0 .social.active {
-  -webkit-transition:all .4s ease;
-  opacity:1;
-  transition:all .4s ease;
+  transition:         all .4s ease;
+  -webkit-transition: all .4s ease;
+  opacity: 1;
 }
 
+// top-positioned transition
 .share-button.sharer-0 .social.active.top {
-  -ms-transform:scale(1) translateY(-10px);
-  -webkit-transform:scale(1) translateY(-10px);
-  transform:scale(1) translateY(-10px);
+  -ms-transform:     scale(1) translateY(-10px);
+  -webkit-transform: scale(1) translateY(-10px);
+  transform:         scale(1) translateY(-10px);
 }
 
+// bottom-positioned transition
 .share-button.sharer-0 .social.active.bottom {
-  -ms-transform:scale(1) translateY(15px);
-  -webkit-transform:scale(1) translateY(15px);
-  transform:scale(1) translateY(15px);
+  -ms-transform:     scale(1) translateY(15px);
+  -webkit-transform: scale(1) translateY(15px);
+  transform:         scale(1) translateY(15px);
 }
 
+// middle-right-positioned transition
 .share-button.sharer-0 .social.active.middle.right {
-  -ms-transform:scale(1) translateX(10px);
-  -webkit-transform:scale(1) translateX(10px);
-  transform:scale(1) translateX(10px);
+  -ms-transform:     scale(1) translateX(10px);
+  -webkit-transform: scale(1) translateX(10px);
+  transform:         scale(1) translateX(10px);
 }
 
+// middle-left-positioned transition
 .share-button.sharer-0 .social.active.middle.left {
-  -ms-transform:scale(1) translateX(-10px);
-  -webkit-transform:scale(1) translateX(-10px);
-  transform:scale(1) translateX(-10px);
+  -ms-transform:     scale(1) translateX(-10px);
+  -webkit-transform: scale(1) translateX(-10px);
+  transform:         scale(1) translateX(-10px);
 }
 
+// ul containing each individual network
 .share-button.sharer-0 .social ul {
-  color:#fff;
-  height:46px;
-  left:0;
-  list-style:none;
-  margin:auto;
-  padding:0;
-  position:relative;
-  right:0;
+  color: #fff;
+  height: 46px;
+  left: 0;
+  list-style: none;
+  margin: auto;
+  padding: 0;
+  position: relative;
+  right: 0;
 }
 
+// network containers
 .share-button.sharer-0 .social ul li {
-  -moz-box-sizing:content-box;
-  -webkit-box-sizing:content-box;
-  -webkit-transition:all .3s ease;
-  box-sizing:content-box;
-  cursor:pointer;
-  display:none;
-  float:left;
-  font-size:20px;
-  height:22px;
-  margin:0;
-  padding:12px 0;
-  position:relative;
-  text-align:center;
-  transition:all .3s ease;
-  width:60px;
-  z-index:2;
+  -moz-box-sizing:    content-box;
+  -webkit-box-sizing: content-box;
+  box-sizing:         content-box;
+  -webkit-transition: all .3s ease;
+  transition:         all .3s ease;
+  cursor: pointer;
+  display: none;
+  float: left;
+  font-size: 20px;
+  height: 22px;
+  margin: 0;
+  padding: 12px 0;
+  position: relative;
+  text-align: center;
+  width: 60px;
+  z-index: 2;
 }
 
+// changes icon color upon hover
 .share-button.sharer-0 .social ul li:hover {
-  color:rgba(0,0,0,.5);
+  color: rgba(0,0,0,.5);
 }
 
-.share-button.sharer-0 .social ul:after {
-  border-left:20px solid transparent;
-  border-right:20px solid transparent;
-  content:'';
-  display:block;
-  height:0;
-  left:0;
-  position:absolute;
-  right:0;
-  width:0;
-}
-
+// Background color for Facebook
 .share-button.sharer-0 .social li[class*=facebook] {
-  background:#3b5998;
-  display:block;
+  background: #3b5998;
+  display: block; // for enabling/disabling networks
 }
 
+// Background color for Twitter
 .share-button.sharer-0 .social li[class*=twitter] {
-  background:#6cdfea;
-  display:block;
+  background: #6cdfea;
+  display: block; // for enabling/disabling networks
 }
 
+// Background color for Google Plus
 .share-button.sharer-0 .social li[class*=gplus] {
-  background:#e34429;
-  display:block;
+  background: #e34429;
+  display: block; // for enabling/disabling networks
 }
 
+// Background color for Pinterest
 .share-button.sharer-0 .social li[class*=pinterest] {
-  background:#c5282f;
-  display:block;
+  background: #c5282f;
+  display: block; // for enabling/disabling networks
 }
 
+// Background color for email
 .share-button.sharer-0 .social li[class*=paper-plane] {
-  background:#42c5b0;
-  display:block;
+  background: #42c5b0;
+  display: block; // for enabling/disabling networks
 }
 ```
