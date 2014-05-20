@@ -1,6 +1,6 @@
-[TODO]
+[TODO: add more details]
 
-Generated CSS:
+Generated CSS (with comments):
 
 ```css
 // Base height and width of the button
@@ -56,6 +56,7 @@ Generated CSS:
   opacity: 0;
 }
 
+// Transform origins for top-anchored networks
 .share-button.sharer-0 .social.top {
   -ms-transform-origin:     0 0;
   -webkit-transform-origin: 0 0;
@@ -63,6 +64,7 @@ Generated CSS:
   margin-top: -80px;
 }
 
+// Transform origins for bottom-anchored networks
 .share-button.sharer-0 .social.bottom {
   -ms-transform-origin:     0 0;
   -webkit-transform-origin: 0 0;
@@ -70,10 +72,12 @@ Generated CSS:
   margin-top: 5px;
 }
 
+// Transform origins for middle-anchored networks
 .share-button.sharer-0 .social.middle {
   margin-top: -34px;
 }
 
+// Transform origins for middle-right-anchored networks
 .share-button.sharer-0 .social.middle.right {
   -ms-transform-origin:     5% 50%;
   -webkit-transform-origin: 5% 50%;
@@ -81,12 +85,14 @@ Generated CSS:
   margin-left: 105px;
 }
 
+// Transform origins for middle-left-anchored networks
 .share-button.sharer-0 .social.middle.left {
   -ms-transform-origin:     5% 50%;
   -webkit-transform-origin: 5% 50%;
   transform-origin:         5% 50%;
 }
 
+// Global left margin for right-anchored networks
 .share-button.sharer-0 .social.right {
   margin-left: 14px;
 }
