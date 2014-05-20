@@ -1,0 +1,1 @@
+<sub>**Note**: All documentation is based on the [latest release](https://github.com/carrot/share-button/releases/latest).</sub>
