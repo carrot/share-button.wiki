@@ -53,13 +53,13 @@ config = {
       image: // image to be shared to Facebook [Default: config.image]
     },
     pinterest: {
-      enabled: // Enable Twitter. [Default: true]
-      url:     // the url you'd like to share to Twitter [Default: config.url]
+      enabled: // Enable Pinterest. [Default: true]
+      url:     // the url you'd like to share to Pinterest [Default: config.url]
       image:   // image to be shared to Pinterest [Default: config.image]
-      description:    // text to be shared alongside your link to Twitter [Default: config.description]
+      description:    // text to be shared alongside your link to Pinterest [Default: config.description]
     },
     email: {
-      enabled: // Enable Twitter. [Default: true]
+      enabled: // Enable Email. [Default: true]
       title:     // the subject of the email [Default: config.title]
       description:    // The body of the email [Default: config.description]
     }
