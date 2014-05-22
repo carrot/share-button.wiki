@@ -26,9 +26,7 @@ config = {
     flyout:            // change the flyout direction of the shares. chose from `top left`, `top center`, `top right`, `bottom left`, `bottom right`, `bottom center`, `middle left`, or `middle right` [Default: `top center`]
     button_font:       // include the Lato font set from the Google Fonts API. [Default: `true`]
     button_text:       // change the text of the button, [Default: `Share`]
-    button_icon:       // change the icon to the left. choose from http://weloveiconfonts.com/#entypo) [Default: 'export']
-    button_background: // background color of the button [Default: #e1e1e1]
-    button_color:      // text color of the button, [Default: #333]  
+    icon_font:         // include the minified Entypo font set. [Default: `true`]
   },
   networks: {
     google_plus: {
