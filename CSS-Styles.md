@@ -24,7 +24,7 @@ Generated CSS (with comments):
 .share-button.sharer-0 label {
   -webkit-transition: all .3s ease;
   transition:         all .3s ease;
-  background: #a29baa;
+  background: black;
   border-radius: 5px;
   color: #333;
   cursor: pointer;
