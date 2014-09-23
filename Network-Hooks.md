@@ -7,7 +7,6 @@ config = {
       before: function() {
         this.url   = "https://github.com/carrot/share-button";
         this.text  = "Changing the Facebook Share Configurations";
-        return this
       },
       after: function() {
         console.log("User shared:", this.url);
@@ -31,7 +30,6 @@ new Share(".share-button-top", {
         console.log("BEFORE", this);
         this.url   = "https://github.com/carrot/share-button";
         this.text  = "Changing the Facebook Share Configurations";
-        return this
       },
       after: function() {
         console.log("User shared:", this.url);
@@ -49,7 +47,6 @@ new Share(".share-button", {
     facebook: {
       before: function(element) {
         this.url = element.getAttribute("data-url");
-        return this
       },
       after: function() {
         console.log("User shared:", this.url);
