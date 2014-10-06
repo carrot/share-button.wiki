@@ -72,7 +72,7 @@ The follow logic is used to populate default values for some of the config keys 
 * *title* - The first defined, non-null value out of (in order):
   * meta tag name='og:title' content attribute value
   * meta tag name='twitter:title' content attribute value
-  * document's <title> tag value
+  * document's title tag value
 
 * *image* - the first defined, non-null value out of (in order): 
   * meta tag name='og:image' content attribute value
