@@ -19,9 +19,9 @@ All options:
 config = {
   protocol:    // the protocol you'd prefer to use. [Default: your current protocol]
   url:         // the url you'd like to share. [Default: `window.location.href`]
-  title:       // title to be shared alongside your link [Default: your page's meta description]
-  description: // text to be shared alongside your link, [Default: your page's meta description]   
-  image:       // image to be shared [Default: your page's meta description]
+  title:       // title to be shared alongside your link [Default: See below in defaults section]
+  description: // text to be shared alongside your link, [Default: See below in defaults section]   
+  image:       // image to be shared [Default: See below in defaults section]
   ui: {
     flyout:            // change the flyout direction of the shares. chose from `top left`, `top center`, `top right`, `bottom left`, `bottom right`, `bottom center`, `middle left`, or `middle right` [Default: `top center`]
     button_font:       // include the Lato font set from the Google Fonts API. [Default: `true`]
@@ -64,3 +64,21 @@ config = {
   }
 }
 ```
+
+## Defaults
+
+The follow logic is used to populate default values for some of the config keys above:
+
+* *title* - The first defined, non-null value out of (in order):
+  * meta tag name='og:title' content attribute value
+  * meta tag name='twitter:title' content attribute value
+  * document's <title> tag value
+
+* *image* - the first defined, non-null value out of (in order): 
+  * meta tag name='og:image' content attribute value
+  * meta tag name='twitter:image' content attribute value
+
+* *description* - the first defined, non-null value out of (in order): 
+  * meta tag name='og:description' content attribute value
+  * meta tag name='twitter:description' content attribute value
+  * meta tag name='description' content attribute value
