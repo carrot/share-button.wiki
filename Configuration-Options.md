@@ -29,7 +29,7 @@ config = {
     icon_font:         // include the minified Entypo font set. [Default: `true`]
   },
   networks: {
-    google_plus: {
+    googlePlus: {
       enabled: // Enable Google+. [Default: true]
       url:     // the url you'd like to share to Google+ [Default: config.url]
     },
@@ -55,6 +55,22 @@ config = {
       url:     // the url you'd like to share to Pinterest [Default: config.url]
       image:   // image to be shared to Pinterest [Default: config.image]
       description:    // text to be shared alongside your link to Pinterest [Default: config.description]
+    },
+    reddit: {
+      enabled: // Enable Reddit. [Default: true]
+      url: // the url you'd like to share to Reddit [Default: config.url]
+      title: // title to be shared alongside your link to Reddit [Default: config.title]
+    },
+    linkedin: {
+      enabled: // Enable LinkedIn. [Default: true]
+      url: // the url you'd like to share to LinkedIn [Default: config.url]
+      title: // title to be shared alongside your link to LinkedIn [Default: config.title],
+      description: // text to be shared alongside your link to LinkedIn [Default: config.description]
+    },
+    whatsapp: {
+      enabled: // Enable WhatsApp. [Default: true]
+      description: // text to be shared alongside your link to WhatsApp [Default: config.description],
+      url: // the url you'd like to share to WhatsApp [Default: config.url]
     },
     email: {
       enabled: // Enable Email. [Default: true]
