@@ -11,7 +11,7 @@ config = {
     }
 }
 
-var share = new Share('.share-button', config);
+var share = new ShareButton('.share-button', config);
 ```
 
 All options:
